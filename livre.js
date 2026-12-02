@@ -20,7 +20,10 @@ const main = document.createElement("main");
 const btnRoman = document.createElement("button");
 const btn300pages = document.createElement("button");
 btnRoman.textContent = "Filtre Roman";
+btnRoman.classList += "btn-solid theme-primary btn-lg";
 btn300pages.textContent = "Filtre 300 pages ou plus";
+btn300pages.classList += "btn-solid theme-primary btn-lg";
+
 
 try {
     const res = await fetch("livres.json");
